@@ -79,18 +79,18 @@ Everything profiled for Bright Data is published on APIs.io rather than in this 
 - [Bright Data Archive API](https://apis.io/apis/bright-data/bright-data-archive-api/) — The Archive API from Bright Data — 4 operation(s) for archive.
 - [Bright Data Billing API](https://apis.io/apis/bright-data/bright-data-billing-api/) — The Billing API from Bright Data — 2 operation(s) for billing.
 - [Bright Data Datasets API](https://apis.io/apis/bright-data/bright-data-datasets-api/) — The Datasets API from Bright Data — 2 operation(s) for datasets.
-- [Bright Data Delivery API](https://apis.io/apis/bright-data/bright-data-delivery-api/) — The Delivery API from Bright Data — 2 operation(s) for delivery.
 - [Bright Data Lookup API](https://apis.io/apis/bright-data/bright-data-lookup-api/) — The Lookup API from Bright Data — 6 operation(s) for lookup.
 - [Bright Data Proxies API](https://apis.io/apis/bright-data/bright-data-proxies-api/) — The Proxies API from Bright Data — 4 operation(s) for proxies.
 - [Bright Data Scrape API](https://apis.io/apis/bright-data/bright-data-scrape-api/) — Trigger and monitor asynchronous scraping jobs.
 - [Bright Data Sessions API](https://apis.io/apis/bright-data/bright-data-sessions-api/) — Inspect active Scraping Browser sessions.
 - [Bright Data Shield API](https://apis.io/apis/bright-data/bright-data-shield-api/) — The Shield API from Bright Data — 4 operation(s) for shield.
-- [Bright Data Snapshots API](https://apis.io/apis/bright-data/bright-data-snapshots-api/) — The Snapshots API from Bright Data — 6 operation(s) for snapshots.
 - [Bright Data Tokens API](https://apis.io/apis/bright-data/bright-data-tokens-api/) — The Tokens API from Bright Data — 1 operation(s) for tokens.
 - [Bright Data Unlock API](https://apis.io/apis/bright-data/bright-data-unlock-api/) — Submit and retrieve unlock requests.
-- [Bright Data Zones API](https://apis.io/apis/bright-data/bright-data-zones-api/) — The Zones API from Bright Data — 3 operation(s) for zones.
 - [Bright Data I Ps API](https://apis.io/apis/bright-data/bright-data-ips-api/) — The IPs API from Bright Data — 2 operation(s) for ips.
 - [Bright Data Scraping Browser (Browser API) CDP WebSocket](https://apis.io/apis/bright-data/bright-data-scraping-browser-cdp/) — Bright Data's Scraping Browser / Browser API: a cloud headless-browser fleet that speaks the Chrome DevTools Protocol (CDP) over a secure WebSocket,…
+- [Bright Data Delivery API](https://apis.io/apis/bright-data/bright-data-delivery-api/) — The Delivery API from Bright Data, for delivery.
+- [Bright Data Snapshots API](https://apis.io/apis/bright-data/bright-data-snapshots-api/) — The Snapshots API from Bright Data, for snapshots.
+- [Bright Data Zones API](https://apis.io/apis/bright-data/bright-data-zones-api/) — The Zones API from Bright Data, for zones.
 
 ### Published properties
 
@@ -189,6 +189,26 @@ Postman and Open Collection request collections.
 - [Bright Data Web Unlocker API](https://apis.io/collections/bright-data/open-bright-data-web-unlocker-api/)
 - …and 11 more published on APIs.io
 
+#### Overlays (15)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Bright Data Access Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-access-api-phrasing-overlay/)
+- [Bright Data Archive Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-archive-api-phrasing-overlay/)
+- [Bright Data Billing Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-billing-api-phrasing-overlay/)
+- [Bright Data Datasets Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-datasets-api-phrasing-overlay/)
+- [Bright Data Delivery Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-delivery-api-phrasing-overlay/)
+- [Bright Data Ips Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-ips-api-phrasing-overlay/)
+- [Bright Data Lookup Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-lookup-api-phrasing-overlay/)
+- [Bright Data Proxies Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-proxies-api-phrasing-overlay/)
+- [Bright Data Scrape Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-scrape-api-phrasing-overlay/)
+- [Bright Data Sessions Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-sessions-api-phrasing-overlay/)
+- [Bright Data Shield Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-shield-api-phrasing-overlay/)
+- [Bright Data Snapshots Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-snapshots-api-phrasing-overlay/)
+- [Bright Data Tokens Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-tokens-api-phrasing-overlay/)
+- [Bright Data Unlock Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-unlock-api-phrasing-overlay/)
+- [Bright Data Zones Api Phrasing Overlay](https://apis.io/overlays/bright-data/bright-data-zones-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -203,11 +223,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Bright Data Authentication](https://apis.io/security/bright-data/bright-data-authentication/)
 - [Bright Data Domain Security](https://apis.io/security/bright-data/bright-data-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Bright Data Plans Pricing](https://apis.io/plans/bright-data/bright-data-plans-pricing/)
+- [Bright Data Price Estimates](https://apis.io/plans/bright-data/bright-data-price-estimates/)
 
 #### Rate limits (1)
 
@@ -228,29 +249,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://brightdata.com/)
 - [Documentation](https://docs.brightdata.com)
 - [Getting started](https://docs.brightdata.com/quickstart)
+- [API reference](https://docs.brightdata.com/api-reference/authentication)
 - [Pricing](https://brightdata.com/pricing)
 - [Support](https://brightdata.com/contact)
+- [Changelog](https://docs.brightdata.com/release-notes)
 - [Blog](https://brightdata.com/blog)
-- [Trust centre](https://brightdata.com/trust-center)
-- [Terms of service](https://brightdata.com/legal/tos)
-- [Privacy policy](https://brightdata.com/legal/privacy-policy)
+- [Privacy policy](https://brightdata.com/privacy)
 - [GitHub](https://github.com/luminati-io)
 - [Status](https://status.brightdata.com)
 
 ## API Evangelist rating
 
-**Kin Score 45.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 66.6 |
+| Contract quality | 68.5 |
 | Contract governance | 31.8 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 56.0 |
-| Access clarity | 25.0 |
+| Access clarity | 51.1 |
 
-**Agent readiness 46.3** — agent-ready (gated down from agent-native)
+**Agent readiness 46.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -263,10 +284,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -275,8 +296,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bright-data/](https://apis.io/providers/bright-data/).
 
