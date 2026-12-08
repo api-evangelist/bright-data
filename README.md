@@ -88,9 +88,9 @@ Everything profiled for Bright Data is published on APIs.io rather than in this 
 - [Bright Data Unlock API](https://apis.io/apis/bright-data/bright-data-unlock-api/) — Submit and retrieve unlock requests.
 - [Bright Data I Ps API](https://apis.io/apis/bright-data/bright-data-ips-api/) — The IPs API from Bright Data — 2 operation(s) for ips.
 - [Bright Data Scraping Browser (Browser API) CDP WebSocket](https://apis.io/apis/bright-data/bright-data-scraping-browser-cdp/) — Bright Data's Scraping Browser / Browser API: a cloud headless-browser fleet that speaks the Chrome DevTools Protocol (CDP) over a secure WebSocket,…
-- [Bright Data Delivery API](https://apis.io/apis/bright-data/bright-data-delivery-api/) — The Delivery API from Bright Data, for delivery.
-- [Bright Data Snapshots API](https://apis.io/apis/bright-data/bright-data-snapshots-api/) — The Snapshots API from Bright Data, for snapshots.
-- [Bright Data Zones API](https://apis.io/apis/bright-data/bright-data-zones-api/) — The Zones API from Bright Data, for zones.
+- [Bright Data Delivery API](https://apis.io/apis/bright-data/bright-data-delivery-api/) — The Delivery API from Bright Data — 2 operation(s) for delivery.
+- [Bright Data Snapshots API](https://apis.io/apis/bright-data/bright-data-snapshots-api/) — The Snapshots API from Bright Data — 6 operation(s) for snapshots.
+- [Bright Data Zones API](https://apis.io/apis/bright-data/bright-data-zones-api/) — The Zones API from Bright Data — 3 operation(s) for zones.
 
 ### Published properties
 
